@@ -1,0 +1,8 @@
+{% extends "myapp/base.html" %}
+
+{% block content %}
+<h1>Welcome to the User Profile System</h1>
+<p>Manage users and their one-to-one profiles.</p>
+
+<a href="{% url 'user_list' %}">View All Users & Profiles</a>
+{% endblock %}
